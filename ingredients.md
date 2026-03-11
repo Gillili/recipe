@@ -3,3 +3,4 @@
 * 1 tsp salt
 * 1/2 onion
 * 1 tbsp of coriander
+* add some chillies
